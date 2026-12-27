@@ -76,7 +76,7 @@ const year = new Date().getFullYear();
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="author" content={site.name} />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="robots" content="noindex, nofollow" />
     <meta name="generator" content={Astro.generator} />
     {canonical && <link rel="canonical" href={canonical} />}
     <meta property="og:type" content="website" />
@@ -97,6 +97,7 @@ const year = new Date().getFullYear();
   <body>
     <Sidebar />
     <main class="main">
+      <aside aria-label="VYLINO portfolio demo" style="position:relative;z-index:100;box-sizing:border-box;background:#17232b;color:#fff;padding:12px 18px;text-align:center;font:500 14px/1.6 system-ui,sans-serif;letter-spacing:normal;word-wrap:break-word">Portfolio demo by <a href="https://vylino.com/" style="color:#fff;text-decoration:underline">VYLINO</a> · Want a website like this? <a href="tel:+919098193452" style="color:#fff;text-decoration:underline">+91 9098193452</a> · <a href="mailto:contact@vylino.com?subject=Website%20development%20enquiry" style="color:#fff;text-decoration:underline">contact@vylino.com</a></aside>
       <slot />
       <footer class="site-footer">
         <p class="site-footer__line">
